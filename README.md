@@ -37,6 +37,22 @@ These settings go well with any Feles theme:
 "workbench.tree.indent": 20
 ```
 
+If you use VS Code's modern UI, Feles looks best with pill tabs. The tab rows are flat, and the editor and terminal tabs match. Add both settings, because without the second one the active editor tab loses its fill while you hover it:
+
+```json
+"workbench.experimental.modernUIEditorTabStyle": "pill",
+"workbench.colorCustomizations": {
+  "[Feles Cinnamon Dark][Feles Russian Blue Dark][Feles Siamese Dark][Feles Marmalade Dark][Feles Lilac Dark][Feles Chartreux Dark][Feles Tuxedo Dark]": {
+    "modernEditorTab.activeHoverBackground": "#2a2e35"
+  },
+  "[Feles Cinnamon Light][Feles Russian Blue Light][Feles Siamese Light][Feles Marmalade Light][Feles Lilac Light][Feles Chartreux Light][Feles Tuxedo Light]": {
+    "modernEditorTab.activeHoverBackground": "#dfe1e5"
+  }
+}
+```
+
+VS Code's default connected tabs need no settings. The editor and terminal tabs also match there, on a slightly darker row (light gray in the light themes). Remove the second setting if you go back to them. The tab style setting is experimental, so VS Code may rename or remove it.
+
 ### Cinnamon
 
 Cinnamon pairs its red accent with code colors based on Gatito Theme.

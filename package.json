@@ -1,8 +1,8 @@
 {
   "name": "feles-theme",
   "displayName": "Feles Theme",
-  "description": "Soft, JetBrains-inspired dark and light themes in seven cat coats: Cinnamon, Russian Blue, Siamese, Marmalade, Lilac, Chartreux and Tuxedo.",
-  "version": "2.4.0",
+  "description": "Soft dark and light themes in seven cat coats: Cinnamon, Russian Blue, Siamese, Marmalade, Lilac, Chartreux and Tuxedo.",
+  "version": "2.5.2",
   "publisher": "TaouMou",
   "license": "MIT",
   "icon": "images/logo.png",
@@ -45,6 +45,13 @@
     "Taoumou"
   ],
   "contributes": {
+    "configurationDefaults": {
+      "workbench.colorCustomizations": {
+        "[Feles *]": {
+          "modernTab.hoverBackground": "#00000000"
+        }
+      }
+    },
     "themes": [
       {
         "label": "Feles Cinnamon Dark",

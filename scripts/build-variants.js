@@ -24,12 +24,11 @@ const variants = [
 		name: "Feles Siamese Dark",
 		type: "dark",
 		scheme: "jetbrains",
+		accentText: "#659afe",
 		accent: {
 			"#8abbaf": "#3574f0", // accent
 			"#98c3b9": "#366ace", // accent hover
-			"#7eaba0": "#366ace", // status bar hover, a step darker than the accent
 			"#0d1212": "#ffffff", // text on accent
-			"#3f5050": "#2a4170", // text selection
 			"#b6e3d6": "#99bbff", // match highlight on selection
 			"#2f3a3c": "#1e2c49", // active activity bar button
 			"#4b6260": "#25437d" // list, palette and autocomplete selection
@@ -63,10 +62,10 @@ const variants = [
 		name: "Feles Siamese Light",
 		type: "light",
 		scheme: "jetbrains",
+		accentText: "#1c51c7",
 		accent: {
 			"#377263": "#2b62d9", // accent, a step deeper than Siamese Dark's #3574f0
 			"#2f6155": "#2556c2", // accent hover
-			"#c3d8d2": "#a6d2ff", // text selection
 			"#1f4f43": "#315fbd", // match highlight on selection
 			"#d0e0db": "#d0def8", // active activity bar button
 			"#b8cfc8": "#b8cefa" // list, palette and autocomplete selection
@@ -98,14 +97,13 @@ const variants = [
 		accent: {
 			"#8abbaf": "#d7a54b", // accent
 			"#98c3b9": "#e0b462", // accent hover
-			"#7eaba0": "#c49644", // status bar hover, a step darker than the accent
 			"#0d1212": "#1a1408", // text on accent
-			"#3f5050": "#574930", // text selection
 			"#b6e3d6": "#f0d49a", // match highlight on selection
 			"#2f3a3c": "#3e3628", // active activity bar button
 			"#4b6260": "#6e5933" // list, palette and autocomplete selection
 		},
 		scheme: "ayu",
+		accentText: "#d8a64c",
 		code: {
 			fg: "#bfbdb6", keyword: "#ff8f40", operator: "#f29668", string: "#aad94c", number: "#d2a6ff", comment: "#5a6673",
 			constant: "#d2a6ff", function: "#ffb454", type: "#59c2ff", libraryType: "#39bae6", member: "#f07178",
@@ -127,12 +125,12 @@ const variants = [
 		accent: {
 			"#377263": "#9a6700", // accent
 			"#2f6155": "#855900", // accent hover
-			"#c3d8d2": "#e1d1b3", // text selection
 			"#1f4f43": "#6e4a00", // match highlight on selection
 			"#d0e0db": "#e4dbc8", // active activity bar button
 			"#b8cfc8": "#dccaa6" // list, palette and autocomplete selection
 		},
 		scheme: "ayu",
+		accentText: "#7f5402",
 		code: {
 			fg: "#5c6166", keyword: "#fa8532", operator: "#f2a191", string: "#86b300", number: "#a37acc", comment: "#adaeb1",
 			constant: "#a37acc", function: "#eba400", type: "#22a4e6", libraryType: "#55b4d4", member: "#f07171",
@@ -154,14 +152,13 @@ const variants = [
 		accent: {
 			"#8abbaf": "#a895db", // accent
 			"#98c3b9": "#b4a3e2", // accent hover
-			"#7eaba0": "#9988c7", // status bar hover, a step darker than the accent
 			"#0d1212": "#16121f", // text on accent
-			"#3f5050": "#443f5c", // text selection
 			"#b6e3d6": "#d9ccf5", // match highlight on selection
 			"#2f3a3c": "#332f42", // active activity bar button
 			"#4b6260": "#4f4870" // list, palette and autocomplete selection
 		},
 		scheme: "catppuccin",
+		accentText: "#b29fe6",
 		// Catppuccin Mocha
 		code: {
 			fg: "#cdd6f4", punctuation: "#9399b2", comment: "#9399b2", string: "#a6e3a1", escape: "#f5c2e7", constant: "#fab387",
@@ -183,12 +180,12 @@ const variants = [
 		accent: {
 			"#377263": "#7651c2", // accent
 			"#2f6155": "#6845ad", // accent hover
-			"#c3d8d2": "#dcd0f2", // text selection
 			"#1f4f43": "#4f2f94", // match highlight on selection
 			"#d0e0db": "#e3dcf1", // active activity bar button
 			"#b8cfc8": "#d5caee" // list, palette and autocomplete selection
 		},
 		scheme: "catppuccin",
+		accentText: "#6a43b3",
 		// Catppuccin Latte
 		code: {
 			fg: "#4c4f69", punctuation: "#7c7f93", comment: "#7c7f93", string: "#40a02b", escape: "#ea76cb", constant: "#fe640b",
@@ -210,14 +207,13 @@ const variants = [
 		accent: {
 			"#8abbaf": "#a7c080", // accent
 			"#98c3b9": "#b3c991", // accent hover
-			"#7eaba0": "#98af74", // status bar hover, a step darker than the accent
 			"#0d1212": "#141a0c", // text on accent
-			"#3f5050": "#424d38", // text selection
 			"#b6e3d6": "#d5e5bd", // match highlight on selection
 			"#2f3a3c": "#333a2c", // active activity bar button
 			"#4b6260": "#4d5a3e" // list, palette and autocomplete selection
 		},
 		scheme: "everforest",
+		accentText: "#a7c080",
 		// Everforest Dark, medium
 		code: {
 			fg: "#d3c6aa", comment: "#859289", red: "#e67e80", orange: "#e69875", yellow: "#dbbc7f", green: "#a7c080",
@@ -238,12 +234,12 @@ const variants = [
 		accent: {
 			"#377263": "#5f7d2e", // accent
 			"#2f6155": "#536d28", // accent hover
-			"#c3d8d2": "#d9e4c6", // text selection
 			"#1f4f43": "#3f5a14", // match highlight on selection
 			"#d0e0db": "#e0e7d3", // active activity bar button
 			"#b8cfc8": "#d0dcba" // list, palette and autocomplete selection
 		},
 		scheme: "everforest",
+		accentText: "#4a6713",
 		// Everforest Light, medium
 		code: {
 			fg: "#5c6a72", comment: "#939f91", red: "#f85552", orange: "#f57d26", yellow: "#dfa000", green: "#8da101",
@@ -264,14 +260,13 @@ const variants = [
 		accent: {
 			"#8abbaf": "#b4b9c2", // accent
 			"#98c3b9": "#c3c7cf", // accent hover
-			"#7eaba0": "#a5a9b2", // status bar hover, a step darker than the accent
 			"#0d1212": "#16181c", // text on accent
-			"#3f5050": "#3c4048", // text selection
 			"#b6e3d6": "#e2e4e8", // match highlight on selection
 			"#2f3a3c": "#2f3237", // active activity bar button
 			"#4b6260": "#464a52" // list, palette and autocomplete selection
 		},
 		scheme: "alabaster",
+		accentText: "#b4b9c2",
 		// Alabaster Dark
 		code: {
 			fg: "#cecece", punctuation: "#708b8d", comment: "#dfdf8e", string: "#95cb82", constant: "#cc8bc9", definition: "#71ade7"
@@ -296,12 +291,12 @@ const variants = [
 		accent: {
 			"#377263": "#5a6372", // accent, the light counterpart of Tuxedo Dark's silver
 			"#2f6155": "#4d5562", // accent hover
-			"#c3d8d2": "#d5dae2", // text selection
 			"#1f4f43": "#2f3540", // match highlight on selection
 			"#d0e0db": "#dde1e7", // active activity bar button
 			"#b8cfc8": "#cfd5de" // list, palette and autocomplete selection
 		},
 		scheme: "alabaster",
+		accentText: "#535c6b",
 		// Alabaster
 		code: {
 			fg: "#000000", punctuation: "#777777", comment: "#aa3731", string: "#448c27", constant: "#7a3e9d", definition: "#325cc0"
@@ -609,6 +604,38 @@ const schemes = {
 
 const base7 = (v) => v.slice(0, 7).toLowerCase();
 
+// Paints a translucent #rrggbbaa color onto a solid one.
+const flatten = (over, under) => {
+	const alpha = parseInt(over.slice(7), 16) / 255;
+	const channel = (hex, i) => parseInt(hex.slice(i, i + 2), 16);
+	return "#" + [1, 3, 5].map((i) => Math.round(channel(under, i) * (1 - alpha) + channel(over, i) * alpha).toString(16).padStart(2, "0")).join("");
+};
+
+// Switched-on toggles and the status bar look like the selected activity bar icon: a faint
+// accent tint with accent text. `accentText` is the accent, with its brightness adjusted where needed to
+// reach 4.5:1 on two layers of the tint, which is what hovering the debugging status bar shows.
+// Click and compact hovers are solid, because VS Code stacks them on the normal hover. Hovering a prominent
+// item while debugging shows three layers, too strong for accent text, so its hover text is neutral.
+const accentStyle = (colors, text) => {
+	const tint = colors["modernActivityBarItem.activeBackground"];
+	const debugging = flatten(tint, colors["statusBar.background"]);
+	const strong = flatten(tint, debugging);
+	return {
+		"inputOption.activeForeground": text,
+		"statusBar.debuggingBackground": debugging,
+		"statusBar.debuggingForeground": text,
+		"statusBar.debuggingBorder": debugging,
+		"statusBarItem.hoverBackground": tint,
+		"statusBarItem.hoverForeground": text,
+		"statusBarItem.compactHoverBackground": strong,
+		"statusBarItem.activeBackground": strong,
+		"statusBarItem.prominentBackground": tint,
+		"statusBarItem.prominentForeground": text,
+		"statusBarItem.prominentHoverBackground": tint,
+		"statusBarItem.prominentHoverForeground": colors["list.activeSelectionForeground"]
+	};
+};
+
 for (const v of variants) {
 	const base = JSON.parse(fs.readFileSync(path.join(themesDir, v.base), "utf8"));
 	const role = (hex) => v.code && v.syntax[hex] && v.code[v.syntax[hex]];
@@ -623,7 +650,7 @@ for (const v of variants) {
 		colors[key] = (mapped || hex) + value.slice(7);
 	}
 	if (v.code) colors["editor.foreground"] = v.code.fg;
-	Object.assign(colors, v.overrides);
+	Object.assign(colors, accentStyle(colors, v.accentText), v.overrides);
 
 	const tokenColors = base.tokenColors.map((rule) => {
 		const settings = { ...rule.settings };
