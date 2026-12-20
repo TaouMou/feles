@@ -2,6 +2,14 @@
 
 All notable changes to Feles Theme are listed here, newest first. Versions before 2.0.0 were released as Gatito Nightly.
 
+## Unreleased
+
+- Fixed the sidebars in VS Code 1.149's modern UI: the primary and secondary sidebars, and their tabs, have no outlines again.
+- The active editor and terminal tabs match in VS Code's modern UI, in both tab styles. Connected tabs take the background of the editor or panel they open, and pill tabs share one gray fill.
+- The active editor tab no longer has an accent underline in the modern UI, so it joins the editor the way the terminal tab joins its panel. In the classic UI, the accent line moves to the top of the active editor tab.
+- The connected tab rows in VS Code's modern UI use the window color, so the sidebar tabs blend into their sidebar.
+- The README recommends pill tabs for the modern UI.
+
 ## 2.4.0 - 2026-10-31
 
 - Status bar items hover in a solid shade of the accent instead of gray: one step darker in the dark themes and a pale tint in the light themes. The hover stays visible and readable on the accent-colored status bar while debugging.
