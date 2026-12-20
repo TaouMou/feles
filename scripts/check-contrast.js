@@ -34,6 +34,16 @@ const pairs = [
 	{ label: "status bar debugging", fg: ["statusBar.debuggingForeground", "statusBar.foreground", "foreground"], bg: ["statusBar.debuggingBackground"], on: "editor.background", min: TEXT },
 	// While debugging, the hover background is drawn over the debugging color, not the normal status bar
 	{ label: "status bar hover (debugging)", fg: ["statusBarItem.hoverForeground", "statusBar.debuggingForeground", "foreground"], bg: ["statusBarItem.hoverBackground"], on: "statusBar.debuggingBackground", min: TEXT },
+	{ label: "status bar click", fg: ["statusBarItem.hoverForeground"], bg: ["statusBarItem.activeBackground"], on: "statusBar.background", min: TEXT },
+	{ label: "status bar compact hover", fg: ["statusBarItem.hoverForeground"], bg: ["statusBarItem.compactHoverBackground"], on: "statusBar.background", min: TEXT },
+	{ label: "menu bar hover", fg: ["menubar.selectionForeground"], bg: ["menubar.selectionBackground"], on: "titleBar.activeBackground", min: TEXT },
+	{ label: "command center hover", fg: ["commandCenter.activeForeground"], bg: ["commandCenter.activeBackground"], on: "commandCenter.background", min: TEXT },
+	{ label: "prominent item", fg: ["statusBarItem.prominentForeground"], bg: ["statusBarItem.prominentBackground"], on: "statusBar.background", min: TEXT },
+	{ label: "prominent item (debugging)", fg: ["statusBarItem.prominentForeground"], bg: ["statusBarItem.prominentBackground"], on: "statusBar.debuggingBackground", min: TEXT },
+	{ label: "toggle on (search box)", fg: ["inputOption.activeForeground"], bg: ["inputOption.activeBackground"], on: "input.background", min: TEXT },
+	{ label: "toggle on (widget)", fg: ["inputOption.activeForeground"], bg: ["inputOption.activeBackground"], on: "editorWidget.background", min: TEXT },
+	{ label: "toggle on (sidebar)", fg: ["inputOption.activeForeground"], bg: ["inputOption.activeBackground"], on: "sideBar.background", min: TEXT },
+	{ label: "toggle on (editor)", fg: ["inputOption.activeForeground"], bg: ["inputOption.activeBackground"], on: "editor.background", min: TEXT },
 	{ label: "remote item", fg: ["statusBarItem.remoteForeground", "statusBar.foreground", "foreground"], bg: ["statusBarItem.remoteBackground"], on: "statusBar.background", min: TEXT },
 	{ label: "remote item hover", fg: ["statusBarItem.remoteHoverForeground", "statusBarItem.remoteForeground", "foreground"], bg: ["statusBarItem.remoteHoverBackground"], on: "statusBarItem.remoteBackground", min: TEXT },
 	{ label: "button", fg: ["button.foreground"], bg: ["button.background"], on: "sideBar.background", min: TEXT },
@@ -61,7 +71,6 @@ const exceptions = [
 	{ pair: "comment", themes: ["Feles Marmalade Dark"], floor: 2.84, reason: commentReason },
 	{ pair: "comment", themes: ["Feles Marmalade Light"], floor: 2.21, reason: commentReason },
 	{ pair: "comment", themes: ["Feles Chartreux Light"], floor: 2.75, reason: commentReason },
-	{ pair: "status bar debugging", themes: ["Feles Siamese Dark"], floor: 4.27, reason: siameseReason },
 	{ pair: "remote item", themes: ["Feles Siamese Dark"], floor: 4.27, reason: siameseReason },
 	{ pair: "button", themes: ["Feles Siamese Dark"], floor: 4.27, reason: siameseReason }
 ];

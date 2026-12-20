@@ -2,6 +2,11 @@
 
 All notable changes to Feles Theme are listed here, newest first. Versions before 2.0.0 were released as Gatito Nightly.
 
+## Unreleased
+
+- The status bar follows the selected activity bar icon: hovering an item shows a faint accent tint with accent text, and the whole bar takes that look while debugging instead of a solid accent.
+- Highlighted status bar items use the same accent tint and text, and switched-on toggles, such as Match Case in search, have accent-colored symbols.
+
 ## 2.5.1 - 2026-12-20
 
 - Shortened the Marketplace description. No theme changes.
