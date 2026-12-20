@@ -2,6 +2,10 @@
 
 All notable changes to Feles Theme are listed here, newest first. Versions before 2.0.0 were released as Gatito Nightly.
 
+## 2.5.1 - 2026-12-20
+
+- Shortened the Marketplace description. No theme changes.
+
 ## 2.5.0 - 2026-12-20
 
 - Fixed the sidebars in VS Code 1.149's modern UI: the primary and secondary sidebars, and their tabs, have no outlines again.
