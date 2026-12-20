@@ -2,7 +2,7 @@
 
 All notable changes to Feles Theme are listed here, newest first. Versions before 2.0.0 were released as Gatito Nightly.
 
-## Unreleased
+## 2.5.0 - 2026-12-20
 
 - Fixed the sidebars in VS Code 1.149's modern UI: the primary and secondary sidebars, and their tabs, have no outlines again.
 - The active editor and terminal tabs match in VS Code's modern UI, in both tab styles. Connected tabs take the background of the editor or panel they open, and pill tabs share one gray fill.
