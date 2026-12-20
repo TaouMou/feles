@@ -45,6 +45,13 @@
     "Taoumou"
   ],
   "contributes": {
+    "configurationDefaults": {
+      "workbench.colorCustomizations": {
+        "[Feles *]": {
+          "modernTab.hoverBackground": "#00000000"
+        }
+      }
+    },
     "themes": [
       {
         "label": "Feles Cinnamon Dark",
