@@ -10,6 +10,7 @@ All notable changes to Feles Theme are listed here, newest first. Versions befor
 - The connected tab rows in VS Code's modern UI use the window color, so the sidebar tabs blend into their sidebar.
 - Hovering a tab in VS Code's modern UI brightens its text without a box behind it, and the active tab doesn't change. Connected editor tabs ignore a theme's hover color, so the extension sets it as a default that only applies to Feles themes.
 - Status bar items hover in neutral gray instead of a shade of the accent, and stay readable while debugging.
+- Selected text in the editor and terminal is neutral gray in every theme instead of a tint of the accent. Selected list rows keep the accent.
 - The README recommends pill tabs for the modern UI, with a second setting that keeps the active pill filled on hover.
 
 ## 2.4.0 - 2026-10-31

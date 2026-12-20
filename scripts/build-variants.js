@@ -28,7 +28,6 @@ const variants = [
 			"#8abbaf": "#3574f0", // accent
 			"#98c3b9": "#366ace", // accent hover
 			"#0d1212": "#ffffff", // text on accent
-			"#3f5050": "#2a4170", // text selection
 			"#b6e3d6": "#99bbff", // match highlight on selection
 			"#2f3a3c": "#1e2c49", // active activity bar button
 			"#4b6260": "#25437d" // list, palette and autocomplete selection
@@ -65,7 +64,6 @@ const variants = [
 		accent: {
 			"#377263": "#2b62d9", // accent, a step deeper than Siamese Dark's #3574f0
 			"#2f6155": "#2556c2", // accent hover
-			"#c3d8d2": "#a6d2ff", // text selection
 			"#1f4f43": "#315fbd", // match highlight on selection
 			"#d0e0db": "#d0def8", // active activity bar button
 			"#b8cfc8": "#b8cefa" // list, palette and autocomplete selection
@@ -98,7 +96,6 @@ const variants = [
 			"#8abbaf": "#d7a54b", // accent
 			"#98c3b9": "#e0b462", // accent hover
 			"#0d1212": "#1a1408", // text on accent
-			"#3f5050": "#574930", // text selection
 			"#b6e3d6": "#f0d49a", // match highlight on selection
 			"#2f3a3c": "#3e3628", // active activity bar button
 			"#4b6260": "#6e5933" // list, palette and autocomplete selection
@@ -125,7 +122,6 @@ const variants = [
 		accent: {
 			"#377263": "#9a6700", // accent
 			"#2f6155": "#855900", // accent hover
-			"#c3d8d2": "#e1d1b3", // text selection
 			"#1f4f43": "#6e4a00", // match highlight on selection
 			"#d0e0db": "#e4dbc8", // active activity bar button
 			"#b8cfc8": "#dccaa6" // list, palette and autocomplete selection
@@ -153,7 +149,6 @@ const variants = [
 			"#8abbaf": "#a895db", // accent
 			"#98c3b9": "#b4a3e2", // accent hover
 			"#0d1212": "#16121f", // text on accent
-			"#3f5050": "#443f5c", // text selection
 			"#b6e3d6": "#d9ccf5", // match highlight on selection
 			"#2f3a3c": "#332f42", // active activity bar button
 			"#4b6260": "#4f4870" // list, palette and autocomplete selection
@@ -180,7 +175,6 @@ const variants = [
 		accent: {
 			"#377263": "#7651c2", // accent
 			"#2f6155": "#6845ad", // accent hover
-			"#c3d8d2": "#dcd0f2", // text selection
 			"#1f4f43": "#4f2f94", // match highlight on selection
 			"#d0e0db": "#e3dcf1", // active activity bar button
 			"#b8cfc8": "#d5caee" // list, palette and autocomplete selection
@@ -208,7 +202,6 @@ const variants = [
 			"#8abbaf": "#a7c080", // accent
 			"#98c3b9": "#b3c991", // accent hover
 			"#0d1212": "#141a0c", // text on accent
-			"#3f5050": "#424d38", // text selection
 			"#b6e3d6": "#d5e5bd", // match highlight on selection
 			"#2f3a3c": "#333a2c", // active activity bar button
 			"#4b6260": "#4d5a3e" // list, palette and autocomplete selection
@@ -234,7 +227,6 @@ const variants = [
 		accent: {
 			"#377263": "#5f7d2e", // accent
 			"#2f6155": "#536d28", // accent hover
-			"#c3d8d2": "#d9e4c6", // text selection
 			"#1f4f43": "#3f5a14", // match highlight on selection
 			"#d0e0db": "#e0e7d3", // active activity bar button
 			"#b8cfc8": "#d0dcba" // list, palette and autocomplete selection
@@ -261,7 +253,6 @@ const variants = [
 			"#8abbaf": "#b4b9c2", // accent
 			"#98c3b9": "#c3c7cf", // accent hover
 			"#0d1212": "#16181c", // text on accent
-			"#3f5050": "#3c4048", // text selection
 			"#b6e3d6": "#e2e4e8", // match highlight on selection
 			"#2f3a3c": "#2f3237", // active activity bar button
 			"#4b6260": "#464a52" // list, palette and autocomplete selection
@@ -291,7 +282,6 @@ const variants = [
 		accent: {
 			"#377263": "#5a6372", // accent, the light counterpart of Tuxedo Dark's silver
 			"#2f6155": "#4d5562", // accent hover
-			"#c3d8d2": "#d5dae2", // text selection
 			"#1f4f43": "#2f3540", // match highlight on selection
 			"#d0e0db": "#dde1e7", // active activity bar button
 			"#b8cfc8": "#cfd5de" // list, palette and autocomplete selection
